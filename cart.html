@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Hello</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="bi bi-hexagon-fill me-2 text-primary"></i>Hello
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="index.html">Continue Shopping</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold text-primary" href="#"><i class="bi bi-lock-fill me-1"></i> Secure
+                            Checkout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Spacer -->
+    <div style="height: 100px;"></div>
+
+    <div class="container py-4">
+        <h1 class="display-6 fw-bold mb-4">Your Shopping Cart <span class="text-muted fs-4 fw-normal">(2 items)</span>
+        </h1>
+
+        <!-- Empty State (Hidden) -->
+        <!--
+        <div class="text-center py-5">
+            <div class="bg-white rounded-circle d-inline-flex p-4 mb-4 shadow-sm">
+                <i class="bi bi-cart-x fs-1 text-muted"></i>
+            </div>
+            <h3>Your cart is empty</h3>
+            <p class="text-muted mb-4">Looks like you haven't added anything to your cart yet.</p>
+            <a href="products.html" class="btn btn-primary rounded-pill px-5">Start Shopping</a>
+        </div>
+        -->
+
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <!-- Cart Items -->
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-4">
+                    <div class="card-body p-0">
+                        <!-- Item 1 -->
+                        <div class="p-4 border-bottom">
+                            <div class="row align-items-center">
+                                <div class="col-md-2">
+                                    <div class="bg-light rounded-3 p-2">
+                                        <img src="https://placehold.co/100x100/f8fafc/334155?text=Headphones"
+                                            class="img-fluid mix-blend-multiply" alt="Product">
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><a href="product-detail.html"
+                                            class="text-dark text-decoration-none">Wireless Headphones X1</a></h6>
+                                    <p class="text-muted small mb-0">Color: Midnight Black</p>
+                                    <p class="text-success small mb-0"><i class="bi bi-check"></i> In Stock</p>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="input-group input-group-sm">
+                                        <button class="btn btn-outline-secondary" type="button"><i
+                                                class="bi bi-dash"></i></button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary" type="button"><i
+                                                class="bi bi-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 text-end">
+                                    <div class="fw-bold fs-5">$199.00</div>
+                                    <button
+                                        class="btn btn-link text-muted p-0 small text-decoration-none hover-danger">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="p-4">
+                            <div class="row align-items-center">
+                                <div class="col-md-2">
+                                    <div class="bg-light rounded-3 p-2">
+                                        <img src="https://placehold.co/100x100/f8fafc/334155?text=Keyboard"
+                                            class="img-fluid mix-blend-multiply" alt="Product">
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <h6 class="fw-bold mb-1"><a href="product-detail.html"
+                                            class="text-dark text-decoration-none">Mechanical Keyboard Pro</a></h6>
+                                    <p class="text-muted small mb-0">Switch: Cherry MX Blue</p>
+                                    <p class="text-warning small mb-0"><i class="bi bi-exclamation-circle"></i> Low
+                                        Stock</p>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="input-group input-group-sm">
+                                        <button class="btn btn-outline-secondary" type="button"><i
+                                                class="bi bi-dash"></i></button>
+                                        <input type="text" class="form-control text-center" value="1">
+                                        <button class="btn btn-outline-secondary" type="button"><i
+                                                class="bi bi-plus"></i></button>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 text-end">
+                                    <div class="fw-bold fs-5">$89.00</div>
+                                    <button
+                                        class="btn btn-link text-muted p-0 small text-decoration-none hover-danger">Remove</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 bg-white">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold mb-4">Order Summary</h5>
+
+                        <div class="d-flex justify-content-between mb-2 small">
+                            <span class="text-muted">Subtotal</span>
+                            <span class="fw-semibold">$288.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2 small">
+                            <span class="text-muted">Shipping estimate</span>
+                            <span class="text-success fw-medium">Free</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4 small">
+                            <span class="text-muted">Tax estimate</span>
+                            <span class="fw-semibold">$24.00</span>
+                        </div>
+
+                        <hr class="border-light">
+
+                        <div class="d-flex justify-content-between mb-4 align-items-center">
+                            <span class="fw-bold fs-5">Total</span>
+                            <span class="fw-bold fs-4 text-primary">$312.00</span>
+                        </div>
+
+                        <button class="btn btn-primary w-100 rounded-pill py-3 fw-bold shadow-sm">Checkout</button>
+
+                        <div class="mt-4 text-center">
+                            <p class="text-muted small mb-2"><i class="bi bi-shield-lock-fill me-1"></i> Secure
+                                encrypted checkout</p>
+                            <div class="d-flex justify-content-center gap-2 text-muted fs-5 opacity-50">
+                                <i class="bi bi-credit-card"></i>
+                                <i class="bi bi-paypal"></i>
+                                <i class="bi bi-apple"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

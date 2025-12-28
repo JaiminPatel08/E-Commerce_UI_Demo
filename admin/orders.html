@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - Hello Admin</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .admin-sidebar {
+            min-height: 100vh;
+            background: #fff;
+            border-right: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .admin-sidebar .nav-link {
+            color: var(--text-muted);
+            padding: 0.8rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .admin-sidebar .nav-link:hover {
+            color: var(--primary-color);
+            background: var(--bg-light);
+        }
+
+        .admin-sidebar .nav-link.active {
+            color: var(--primary-color);
+            background: #eef2ff;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="d-flex">
+        <!-- Sidebar -->
+        <div class="admin-sidebar d-flex flex-column flex-shrink-0 p-4" style="width: 260px;">
+            <a href="index.html" class="d-flex align-items-center mb-4 me-md-auto text-dark text-decoration-none">
+                <i class="bi bi-hexagon-fill fs-4 me-2 text-primary"></i>
+                <span class="fs-4 fw-bold text-primary">Hello</span>
+            </a>
+
+            <span class="text-uppercase small text-muted fw-bold ls-1 mb-3 ps-2" style="font-size: 0.75rem;">Menu</span>
+
+            <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="bi bi-grid-1x2 me-2"></i> Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="products.html" class="nav-link">
+                        <i class="bi bi-box-seam me-2"></i> Products
+                    </a>
+                </li>
+                <li>
+                    <a href="orders.html" class="nav-link active" aria-current="page">
+                        <i class="bi bi-cart me-2"></i> Orders
+                    </a>
+                </li>
+                <li>
+                    <a href="users.html" class="nav-link">
+                        <i class="bi bi-people me-2"></i> Users
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 p-4 p-lg-5" style="max-height: 100vh; overflow-y: auto;">
+
+            <header class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h2 class="fw-bold m-0">Order Management</h2>
+                    <p class="text-muted m-0">Track and manage customer orders.</p>
+                </div>
+                <button class="btn btn-outline-secondary rounded-pill px-4 shadow-sm"><i
+                        class="bi bi-download me-2"></i> Export CSV</button>
+            </header>
+
+            <!-- Orders Table -->
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="card-body p-0">
+
+                    <!-- Filters -->
+                    <div class="p-4 border-bottom border-light bg-white d-flex flex-wrap gap-3 align-items-center">
+                        <div class="input-group shadow-sm rounded-pill overflow-hidden" style="max-width: 300px;">
+                            <span class="input-group-text bg-white border-0 ps-3"><i
+                                    class="bi bi-search text-muted"></i></span>
+                            <input type="text" class="form-control border-0 ps-1" placeholder="Search orders...">
+                        </div>
+                        <select class="form-select rounded-pill border-0 bg-light fw-medium w-auto px-3">
+                            <option>Status: All</option>
+                            <option>Completed</option>
+                            <option>Pending</option>
+                            <option>Cancelled</option>
+                        </select>
+                        <input type="date" class="form-control rounded-pill border-0 bg-light fw-medium w-auto px-3">
+                    </div>
+
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0 table-hover">
+                            <thead class="bg-light">
+                                <tr class="text-muted small text-uppercase ls-1">
+                                    <th class="ps-4 py-3 fw-bold border-0">Order ID</th>
+                                    <th class="py-3 fw-bold border-0">Customer</th>
+                                    <th class="py-3 fw-bold border-0">Date</th>
+                                    <th class="py-3 fw-bold border-0">Total</th>
+                                    <th class="py-3 fw-bold border-0">Payment</th>
+                                    <th class="py-3 fw-bold border-0">Status</th>
+                                    <th class="text-end pe-4 py-3 fw-bold border-0">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody class="border-top-0">
+                                <!-- Item 1 -->
+                                <tr>
+                                    <td class="ps-4 fw-medium text-primary">#ORD-001</td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                                style="width: 32px; height: 32px;">JD</div>
+                                            <div>
+                                                <div class="fw-medium">John Doe</div>
+                                                <small class="text-muted">john@example.com</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="text-muted">Oct 24, 2024</td>
+                                    <td class="fw-bold">$299.00</td>
+                                    <td><span class="badge bg-light text-dark border fw-normal"><i
+                                                class="bi bi-credit-card me-1"></i> Paid</span></td>
+                                    <td><span
+                                            class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 fw-normal">Delivered</span>
+                                    </td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm btn-light rounded-circle text-primary"
+                                            title="View Details"><i class="bi bi-eye"></i></button>
+                                    </td>
+                                </tr>
+                                <!-- Item 2 -->
+                                <tr>
+                                    <td class="ps-4 fw-medium text-primary">#ORD-002</td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                                style="width: 32px; height: 32px;">AS</div>
+                                            <div>
+                                                <div class="fw-medium">Alice Smith</div>
+                                                <small class="text-muted">alice@example.com</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="text-muted">Oct 24, 2024</td>
+                                    <td class="fw-bold">$59.00</td>
+                                    <td><span class="badge bg-light text-dark border fw-normal"><i
+                                                class="bi bi-paypal me-1"></i> Paid</span></td>
+                                    <td><span
+                                            class="badge bg-warning bg-opacity-10 text-warning rounded-pill px-3 fw-normal">Processing</span>
+                                    </td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm btn-light rounded-circle text-primary"
+                                            title="View Details"><i class="bi bi-eye"></i></button>
+                                    </td>
+                                </tr>
+                                <!-- Item 3 -->
+                                <tr>
+                                    <td class="ps-4 fw-medium text-primary">#ORD-003</td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <div class="bg-danger text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                                style="width: 32px; height: 32px;">MK</div>
+                                            <div>
+                                                <div class="fw-medium">Mike Kennedy</div>
+                                                <small class="text-muted">mike@example.com</small>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="text-muted">Oct 23, 2024</td>
+                                    <td class="fw-bold">$1,299.00</td>
+                                    <td><span class="badge bg-light text-dark border fw-normal"><i
+                                                class="bi bi-credit-card me-1"></i> Failed</span></td>
+                                    <td><span
+                                            class="badge bg-danger bg-opacity-10 text-danger rounded-pill px-3 fw-normal">Cancelled</span>
+                                    </td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm btn-light rounded-circle text-primary"
+                                            title="View Details"><i class="bi bi-eye"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="card-footer bg-white py-3 border-top-0 d-flex justify-content-between align-items-center">
+                    <div class="small text-muted">Showing 1 to 3 of 15 orders</div>
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination justify-content-center m-0">
+                            <li class="page-item disabled"><a class="page-link rounded-pill border-0 bg-light me-1"
+                                    href="#">Prev</a></li>
+                            <li class="page-item active"><a class="page-link rounded-circle border-0 fw-bold shadow-sm"
+                                    href="#">1</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border-0 text-muted" href="#">2</a>
+                            </li>
+                            <li class="page-item"><a class="page-link rounded-pill border-0 bg-light ms-1"
+                                    href="#">Next</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

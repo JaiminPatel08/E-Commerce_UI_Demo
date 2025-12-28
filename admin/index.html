@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Hello Admin</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .admin-sidebar {
+            min-height: 100vh;
+            background: #fff;
+            border-right: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .admin-sidebar .nav-link {
+            color: var(--text-muted);
+            padding: 0.8rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .admin-sidebar .nav-link:hover {
+            color: var(--primary-color);
+            background: var(--bg-light);
+        }
+
+        .admin-sidebar .nav-link.active {
+            color: var(--primary-color);
+            background: #eef2ff;
+            /* Light indigo/blue tint */
+        }
+
+        .stat-card {
+            border: 1px solid rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <div class="d-flex">
+        <!-- Sidebar -->
+        <div class="admin-sidebar d-flex flex-column flex-shrink-0 p-4" style="width: 260px;">
+            <a href="index.html" class="d-flex align-items-center mb-4 me-md-auto text-dark text-decoration-none">
+                <i class="bi bi-hexagon-fill fs-4 me-2 text-primary"></i>
+                <span class="fs-4 fw-bold text-primary">Hello</span>
+            </a>
+
+            <span class="text-uppercase small text-muted fw-bold ls-1 mb-3 ps-2" style="font-size: 0.75rem;">Menu</span>
+
+            <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active" aria-current="page">
+                        <i class="bi bi-grid-1x2 me-2"></i> Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="products.html" class="nav-link">
+                        <i class="bi bi-box-seam me-2"></i> Products
+                    </a>
+                </li>
+                <li>
+                    <a href="orders.html" class="nav-link">
+                        <i class="bi bi-cart me-2"></i> Orders
+                    </a>
+                </li>
+                <li>
+                    <a href="users.html" class="nav-link">
+                        <i class="bi bi-people me-2"></i> Users
+                    </a>
+                </li>
+            </ul>
+
+            <div class="border-top pt-4">
+                <div class="d-flex align-items-center">
+                    <img src="https://github.com/mdo.png" alt="" width="40" height="40" class="rounded-circle me-2">
+                    <div class="small">
+                        <div class="fw-bold">Admin User</div>
+                        <a href="../index.html" class="text-decoration-none text-muted" style="font-size: 0.8rem;">Sign
+                            out</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 p-4 p-lg-5" style="max-height: 100vh; overflow-y: auto;">
+
+            <header class="d-flex justify-content-between align-items-center mb-5">
+                <div>
+                    <h2 class="fw-bold m-0">Dashboard Overview</h2>
+                    <p class="text-muted m-0">Welcome back, here's what's happening today.</p>
+                </div>
+                <a href="../index.html" class="btn btn-outline-primary rounded-pill px-4" target="_blank">
+                    View Live Store <i class="bi bi-arrow-up-right ms-2"></i>
+                </a>
+            </header>
+
+            <!-- Stats Grid -->
+            <div class="row g-4 mb-5">
+                <!-- Total Sales -->
+                <div class="col-md-3">
+                    <div class="card stat-card border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary bg-opacity-10 p-2 rounded-3 text-primary me-3">
+                                    <i class="bi bi-currency-dollar fs-4"></i>
+                                </div>
+                                <span class="text-muted small fw-bold text-uppercase">Total Revenue</span>
+                            </div>
+                            <h3 class="fw-bold mb-2">$12,450.00</h3>
+                            <div class="d-flex align-items-center small">
+                                <span class="text-success fw-bold bg-success bg-opacity-10 px-2 py-1 rounded me-2">
+                                    <i class="bi bi-arrow-up"></i> 15%
+                                </span>
+                                <span class="text-muted">vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Orders -->
+                <div class="col-md-3">
+                    <div class="card stat-card border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success bg-opacity-10 p-2 rounded-3 text-success me-3">
+                                    <i class="bi bi-bag-check fs-4"></i>
+                                </div>
+                                <span class="text-muted small fw-bold text-uppercase">Total Orders</span>
+                            </div>
+                            <h3 class="fw-bold mb-2">1,254</h3>
+                            <div class="d-flex align-items-center small">
+                                <span class="text-success fw-bold bg-success bg-opacity-10 px-2 py-1 rounded me-2">
+                                    <i class="bi bi-arrow-up"></i> 8%
+                                </span>
+                                <span class="text-muted">vs last month</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Products -->
+                <div class="col-md-3">
+                    <div class="card stat-card border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-warning bg-opacity-10 p-2 rounded-3 text-warning me-3">
+                                    <i class="bi bi-box-fill fs-4"></i>
+                                </div>
+                                <span class="text-muted small fw-bold text-uppercase">Products</span>
+                            </div>
+                            <h3 class="fw-bold mb-2">45</h3>
+                            <div class="d-flex align-items-center small">
+                                <span class="text-muted small">
+                                    <span class="text-danger fw-bold">2</span> low stock
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Users -->
+                <div class="col-md-3">
+                    <div class="card stat-card border-0 shadow-sm h-100 rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-info bg-opacity-10 p-2 rounded-3 text-info me-3">
+                                    <i class="bi bi-people-fill fs-4"></i>
+                                </div>
+                                <span class="text-muted small fw-bold text-uppercase">Active Users</span>
+                            </div>
+                            <h3 class="fw-bold mb-2">890</h3>
+                            <div class="d-flex align-items-center small">
+                                <span class="text-success fw-bold bg-success bg-opacity-10 px-2 py-1 rounded me-2">
+                                    <i class="bi bi-arrow-up"></i> 12%
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Orders Table -->
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                <div class="card-header bg-white border-bottom border-light p-4">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold m-0">Recent Orders</h5>
+                        <a href="orders.html" class="btn btn-sm btn-light text-primary fw-medium rounded-pill px-3">View
+                            All Orders</a>
+                    </div>
+                </div>
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0 table-hover">
+                        <thead class="bg-light">
+                            <tr class="text-muted small text-uppercase ls-1">
+                                <th class="ps-4 py-3 fw-bold border-0">Order ID</th>
+                                <th class="py-3 fw-bold border-0">Customer</th>
+                                <th class="py-3 fw-bold border-0">Date</th>
+                                <th class="py-3 fw-bold border-0">Amount</th>
+                                <th class="py-3 fw-bold border-0">Status</th>
+                                <th class="text-end pe-4 py-3 fw-bold border-0">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody class="border-top-0">
+                            <tr>
+                                <td class="ps-4 fw-medium text-primary">#ORD-001</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                            style="width: 28px; height: 28px;">JD</div>
+                                        <span class="fw-medium">John Doe</span>
+                                    </div>
+                                </td>
+                                <td class="text-muted small">Oct 24, 2024</td>
+                                <td class="fw-bold">$299.00</td>
+                                <td><span
+                                        class="badge bg-success bg-opacity-10 text-success rounded-pill px-3 fw-normal">Completed</span>
+                                </td>
+                                <td class="text-end pe-4"><button
+                                        class="btn btn-sm btn-light rounded-circle text-muted"><i
+                                            class="bi bi-three-dots-vertical"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td class="ps-4 fw-medium text-primary">#ORD-002</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-warning text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                            style="width: 28px; height: 28px;">AS</div>
+                                        <span class="fw-medium">Alice Smith</span>
+                                    </div>
+                                </td>
+                                <td class="text-muted small">Oct 24, 2024</td>
+                                <td class="fw-bold">$399.00</td>
+                                <td><span
+                                        class="badge bg-warning bg-opacity-10 text-warning rounded-pill px-3 fw-normal">Pending</span>
+                                </td>
+                                <td class="text-end pe-4"><button
+                                        class="btn btn-sm btn-light rounded-circle text-muted"><i
+                                            class="bi bi-three-dots-vertical"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td class="ps-4 fw-medium text-primary">#ORD-003</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-info text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                            style="width: 28px; height: 28px;">RJ</div>
+                                        <span class="fw-medium">Robert Johnson</span>
+                                    </div>
+                                </td>
+                                <td class="text-muted small">Oct 23, 2024</td>
+                                <td class="fw-bold">$89.00</td>
+                                <td><span
+                                        class="badge bg-info bg-opacity-10 text-info rounded-pill px-3 fw-normal">Processing</span>
+                                </td>
+                                <td class="text-end pe-4"><button
+                                        class="btn btn-sm btn-light rounded-circle text-muted"><i
+                                            class="bi bi-three-dots-vertical"></i></button></td>
+                            </tr>
+                            <tr>
+                                <td class="ps-4 fw-medium text-primary">#ORD-004</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-danger text-white rounded-circle d-flex align-items-center justify-content-center text-xs me-2"
+                                            style="width: 28px; height: 28px;">EM</div>
+                                        <span class="fw-medium">Emily Miller</span>
+                                    </div>
+                                </td>
+                                <td class="text-muted small">Oct 23, 2024</td>
+                                <td class="fw-bold">$45.00</td>
+                                <td><span
+                                        class="badge bg-danger bg-opacity-10 text-danger rounded-pill px-3 fw-normal">Cancelled</span>
+                                </td>
+                                <td class="text-end pe-4"><button
+                                        class="btn btn-sm btn-light rounded-circle text-muted"><i
+                                            class="bi bi-three-dots-vertical"></i></button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

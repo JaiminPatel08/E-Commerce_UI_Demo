@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello - Premium E-commerce</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="bi bi-hexagon-fill me-2 text-primary"></i>Hello
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <form class="d-flex mx-auto col-lg-5 my-3 my-lg-0">
+                    <div class="input-group shadow-sm rounded-pill overflow-hidden">
+                        <span class="input-group-text bg-white border-0 ps-3"><i
+                                class="bi bi-search text-muted"></i></span>
+                        <input class="form-control border-0 ps-1" type="search" placeholder="Search essentials...">
+                    </div>
+                </form>
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-4">
+                    <li class="nav-item">
+                        <a class="nav-link fw-medium" href="#"><i class="bi bi-person me-1"></i> Account</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary position-relative rounded-pill px-4" href="cart.html">
+                            <i class="bi bi-handbag me-2"></i> Cart
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger border border-light">
+                                2
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section pt-5 mt-5">
+        <div class="container pt-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 order-lg-1 order-2">
+                    <span class="badge bg-primary bg-opacity-10 text-primary mb-3 px-3 py-2 rounded-pill">New Collection
+                        2024</span>
+                    <h1 class="display-3 fw-bold mb-4 text-tight">Elevate Your <br>Everyday Life.</h1>
+                    <p class="lead text-muted mb-5">Curated minimalist essentials for the modern workspace and home.
+                        Quality you can feel, design you can trust.</p>
+                    <div class="d-flex gap-3">
+                        <a href="products.html" class="btn btn-primary btn-lg px-5 shadow-lg">Shop Now</a>
+                        <a href="#featured" class="btn btn-outline-secondary btn-lg px-4 border-0">Explore <i
+                                class="bi bi-arrow-down ms-1"></i></a>
+                    </div>
+
+                    <div class="mt-5 d-flex gap-4 text-muted small">
+                        <div class="d-flex align-items-center"><i class="bi bi-check-circle-fill text-success me-2"></i>
+                            Free Shipping</div>
+                        <div class="d-flex align-items-center"><i class="bi bi-shield-check-fill text-success me-2"></i>
+                            2-Year Warranty</div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-2 order-1">
+                    <div class="position-relative">
+                        <img src="img/hero-banner.png" alt="Workspace" class="img-fluid rounded-4 shadow-lg w-100">
+                        <!-- Floating Badge -->
+                        <div
+                            class="position-absolute bottom-0 start-0 m-4 bg-white p-3 rounded-3 shadow-lg d-flex align-items-center animate-float">
+                            <div class="bg-success rounded-circle p-2 me-3 text-white"><i class="bi bi-cart-check"></i>
+                            </div>
+                            <div>
+                                <div class="fw-bold small">Just ordered</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Premium Headphones</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section class="py-5 my-5" id="featured">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h2 class="fw-bold mb-1">Weekly Bestsellers</h2>
+                    <p class="text-muted m-0">Top picks from our community this week.</p>
+                </div>
+                <a href="products.html" class="btn btn-outline-dark rounded-pill px-4">View All Products</a>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+                <!-- Product Card 1 (Sale) -->
+                <div class="col">
+                    <div class="card h-100 product-card border-0 bg-white">
+                        <div class="product-img-wrapper rounded-3">
+                            <span class="badge badge-sale position-absolute top-0 start-0 m-3 z-1">-15%</span>
+                            <a href="product-detail.html">
+                                <img src="https://placehold.co/600x600/f1f5f9/334155?text=Headphones+Pro" alt="Product">
+                            </a>
+                            <button class="btn btn-light rounded-circle shadow-sm product-action-btn" title="Quick Add">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                        <div class="card-body px-0">
+                            <div class="d-flex justify-content-between mb-1">
+                                <small class="text-muted">Audio</small>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i> 4.9</small>
+                            </div>
+                            <h5 class="card-title fw-bold text-truncate mb-1"><a href="product-detail.html"
+                                    class="text-dark">Studio Wireless Pro</a></h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="fw-bold text-primary">$299.00</span>
+                                <span class="text-muted text-decoration-line-through small">$350.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 (New) -->
+                <div class="col">
+                    <div class="card h-100 product-card border-0 bg-white">
+                        <div class="product-img-wrapper rounded-3">
+                            <span class="badge badge-new position-absolute top-0 start-0 m-3 z-1">NEW</span>
+                            <a href="product-detail.html">
+                                <img src="https://placehold.co/600x600/f1f5f9/334155?text=Smart+Watch" alt="Product">
+                            </a>
+                            <button class="btn btn-light rounded-circle shadow-sm product-action-btn" title="Quick Add">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                        <div class="card-body px-0">
+                            <div class="d-flex justify-content-between mb-1">
+                                <small class="text-muted">Wearables</small>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i> 4.8</small>
+                            </div>
+                            <h5 class="card-title fw-bold text-truncate mb-1"><a href="product-detail.html"
+                                    class="text-dark">Series 7 Aluminum</a></h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="fw-bold text-primary">$399.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="col">
+                    <div class="card h-100 product-card border-0 bg-white">
+                        <div class="product-img-wrapper rounded-3">
+                            <a href="product-detail.html">
+                                <img src="https://placehold.co/600x600/f1f5f9/334155?text=Laptop+Stand" alt="Product">
+                            </a>
+                            <button class="btn btn-light rounded-circle shadow-sm product-action-btn" title="Quick Add">
+                                <i class="bi bi-plus-lg"></i>
+                            </button>
+                        </div>
+                        <div class="card-body px-0">
+                            <div class="d-flex justify-content-between mb-1">
+                                <small class="text-muted">Office</small>
+                                <small class="text-warning"><i class="bi bi-star-fill"></i> 5.0</small>
+                            </div>
+                            <h5 class="card-title fw-bold text-truncate mb-1"><a href="product-detail.html"
+                                    class="text-dark">ErgoLift Stand</a></h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="fw-bold text-primary">$49.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 (Out of Stock) -->
+                <div class="col">
+                    <div class="card h-100 product-card border-0 bg-white opacity-75">
+                        <div class="product-img-wrapper rounded-3">
+                            <span class="badge badge-stock-out position-absolute top-0 start-0 m-3 z-1">Sold Out</span>
+                            <a href="product-detail.html">
+                                <img src="https://placehold.co/600x600/f1f5f9/334155?text=Mech+Key" alt="Product"
+                                    style="filter: grayscale(100%);">
+                            </a>
+                        </div>
+                        <div class="card-body px-0">
+                            <div class="d-flex justify-content-between mb-1">
+                                <small class="text-muted">Peripherals</small>
+                                <small class="text-muted"><i class="bi bi-star-fill"></i> 4.7</small>
+                            </div>
+                            <h5 class="card-title fw-bold text-truncate text-muted mb-1">Mechanical Key V2</h5>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="fw-bold text-muted">$129.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Trust Section -->
+    <section class="py-5 bg-white border-top">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="p-3">
+                        <i class="bi bi-box-seam text-primary display-6 mb-3"></i>
+                        <h6 class="fw-bold">Free Shipping</h6>
+                        <p class="text-muted small">On all orders over $50</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3">
+                        <i class="bi bi-shield-lock text-primary display-6 mb-3"></i>
+                        <h6 class="fw-bold">Secure Payment</h6>
+                        <p class="text-muted small">100% secure checkout</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3">
+                        <i class="bi bi-arrow-repeat text-primary display-6 mb-3"></i>
+                        <h6 class="fw-bold">Easy Returns</h6>
+                        <p class="text-muted small">30-day money back guarantee</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-3">
+                        <i class="bi bi-headset text-primary display-6 mb-3"></i>
+                        <h6 class="fw-bold">24/7 Support</h6>
+                        <p class="text-muted small">We are here to help</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="bi bi-hexagon-fill me-2 fs-4"></i>
+                        <span class="fs-4 fw-bold">Hello</span>
+                    </div>
+                    <p class="small text-muted mb-4 opacity-75">Designed for the future. Premium workspace essentials
+                        for creators and professionals.</p>
+                </div>
+                <div class="col-lg-2 col-md-3">
+                    <h6 class="text-white fw-bold mb-3">Shop</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">New
+                                Arrivals</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">Bestsellers</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">Accessories</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-3">
+                    <h6 class="text-white fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">About Us</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">Careers</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-reset hover-white">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="text-white fw-bold mb-3">Stay in the loop</h6>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control bg-transparent border-secondary text-white"
+                            placeholder="Enter your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 my-4">
+            <div class="text-center text-muted small">
+                &copy; 2024 Hello Inc. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
